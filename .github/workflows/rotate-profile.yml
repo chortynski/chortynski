@@ -1,0 +1,36 @@
+name: Rotate profile banner
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select next banner
+        shell: bash
+        run: |
+          set -euo pipefail
+          variants=(v1 v2 v3)
+          idx=0
+          if [ -f assets/rotations/index ]; then
+            idx="$(cat assets/rotations/index)"
+          fi
+          next=$(( (idx + 1) % ${#variants[@]} ))
+          variant="${variants[$next]}"
+          cp "assets/rotations/banner-${variant}-dark.png" assets/current/banner-dark.png
+          cp "assets/rotations/banner-${variant}-light.png" assets/current/banner-light.png
+          echo "$next" > assets/rotations/index
+
+      - name: Commit current banner
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Rotate profile banner"
+          file_pattern: "assets/current/* assets/rotations/index"

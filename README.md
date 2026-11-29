@@ -11,40 +11,30 @@
   <a href="https://github.com/chortynski"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-github-dark.png"><img src="assets/link-github-light.png" alt="GitHub chortynski" width="150"></picture></a>
 </p>
 
-<details open>
-<summary><strong>What I'm working on</strong></summary>
-<br>
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.png">
+    <img src="assets/work-light.png" alt="Independent research and engineering across web, cloud and AI security, full-stack products and small tools." width="100%">
+  </picture>
+</p>
 
-Independent security research across web, cloud and AI systems. Full-stack products around it, from interface to infrastructure.
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/selected-dark.png">
+    <img src="assets/selected-light.png" alt="Selected work: DBus World, Smoke and owdev.wiki." width="100%">
+  </picture>
+</p>
 
-- Private security research: scope and references on request.
-- Full-stack work: DBus World, Smoke.
-- Small tools and documentation: owdev.wiki and quiet utilities.
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
+    <img src="assets/stack-light.png" alt="Stack: TypeScript, C++, Rust, React, Next.js, Node.js, Tauri, Cloudflare, security tooling and AI." width="100%">
+  </picture>
+</p>
 
-</details>
-
-<details>
-<summary><strong>Selected work</strong></summary>
-<br>
-
-- **DBus World** — live bus simulation for Euro Truck Simulator 2, with real schedules and ProMods map support. Developer and admin.
-- **Smoke** — Linux Git client with a pre-commit secret scanner. Built with Tauri, Rust and TypeScript.
-- **owdev.wiki** — site and documentation for Prometheus, an Overwatch research and reverse-engineering project.
-
-</details>
-
-<details>
-<summary><strong>Stack</strong></summary>
-<br>
-
-**Languages** TypeScript · C++ · Rust  
-**Web** React · Next.js · Node.js  
-**Desktop** Tauri  
-**Cloud** Cloudflare  
-**Security** Web/AppSec · Cloud/CI · AI security  
-**AI** DeepSeek · Claude · ChatGPT · Grok · Gemini  
-**Setup** macOS / Linux · VS Code · AI IDE
-
-</details>
-
-<p align="right"><sub>sprawdzany · chortyn.ski</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.png">
+    <img src="assets/footer-light.png" alt="sprawdzany · chortyn.ski" width="100%">
+  </picture>
+</p>
